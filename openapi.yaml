@@ -1,0 +1,19 @@
+﻿openapi: 3.0.3
+info:
+  title: FinSight analysis API (deployment scaffold)
+  version: 0.1.0
+paths:
+  /analysis:
+    post:
+      summary: Queue a business analysis event
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [business_id]
+              properties:
+                business_id: {type: string}
+      responses:
+        "202": {description: Accepted for asynchronous processing}

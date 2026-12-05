@@ -1,0 +1,9 @@
+Date,Description,Amount,Direction,Category,Reference
+2026-10-03,Small Counter Receipt,30000,Credit,Sales,INV-RET-01
+2026-10-06,Premises Rent Due,45000,Debit,Rent,RENT-OCT
+2026-10-10,Emergency Raw Material Purchase,95000,Debit,Supplies,URG-SUP-1
+2026-10-14,Partial Customer Recovery,40000,Credit,Sales,INV-RET-02
+2026-10-18,Staff Salaries Overdue,70000,Debit,Payroll,SAL-OCT
+2026-10-21,Overdue Power & Water Utility,15000,Debit,Utilities,UTIL-902
+2026-10-22,Scrap Material Sale,15000,Credit,Sales,SCRP-01
+2026-10-23,Courier & Transport Charges,12000,Debit,Logistics,TRN-101

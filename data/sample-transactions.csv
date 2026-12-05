@@ -1,0 +1,9 @@
+﻿date,description,category,amount,status
+2026-10-22,Payment - Aria Retail,Customer payment,84000,Received
+2026-10-21,Supplier - Metro Packaging,Inventory,-36500,Paid
+2026-10-20,Invoice INV-241 - Nova Foods,Receivable,125000,Pending
+2026-10-19,Monthly rent - Unit 14,Rent and utilities,-48000,Paid
+2026-10-18,Payment - Kaveri Stores,Customer payment,62000,Received
+2026-10-17,Electricity bill,Utilities,-12800,Paid
+2026-10-16,Payment - Saffron Mart,Customer payment,95000,Received
+2026-10-15,Staff payroll,Payroll,-156000,Paid

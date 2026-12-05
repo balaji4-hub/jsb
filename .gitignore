@@ -1,0 +1,23 @@
+﻿.env
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+*.pem
+*.key
+
+# Local-only non-FinSight projects and presentation assets
+echoes_game/
+generate_official_template_ppt.py
+generate_starforge_ppt.py
+STARFORGE_SW4_Habitat_Layout_Creator.pptx
+extracted_images/
+template_slides/

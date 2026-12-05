@@ -1,0 +1,9 @@
+Date,Description,Amount,Direction,Category,Reference
+2026-10-01,Customer Receipt - Apex Corp,220000,Credit,Sales,INV-APX-01
+2026-10-04,Factory Premises Rent,35000,Debit,Rent,RENT-OCT
+2026-10-08,Raw Steel Procurement,85000,Debit,Supplies,RAW-4401
+2026-10-12,Customer Receipt - Zenith Retail,180000,Credit,Sales,INV-ZEN-04
+2026-10-16,Factory Staff Wages,75000,Debit,Payroll,WAGE-OCT
+2026-10-19,Power & Machinery Utility,12000,Debit,Utilities,UTIL-882
+2026-10-22,Customer Receipt - Horizon Ltd,250000,Credit,Sales,INV-HOR-09
+2026-10-23,Machine Maintenance & Tools,18000,Debit,Maintenance,MNT-331

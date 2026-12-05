@@ -1,0 +1,82 @@
+﻿================================================================================
+                    FINSIGHT VERIFIED INPUT/OUTPUT GUIDE
+================================================================================
+
+1. COMPLETE LIST OF VERIFIED TEST DATASETS
+--------------------------------------------------------------------------------
+All upload sample files are located in: D:\jsb\data\
+
+1. Bank Transactions Statement:
+   Path: D:\jsb\data\sample-transactions.csv
+   Format: CSV (Date, Description, Amount, Direction, Category, Reference)
+   Target Tab: 'Import records' -> 'Bank Statements'
+
+2. Customer Receivables / Invoices:
+   Path: D:\jsb\data\sample-customer-invoices.csv
+   Format: CSV (Invoice Number, Customer, Amount, Due Date, Expected Date, Status, Reference)
+   Target Tab: 'Import records' -> 'Customer Invoices'
+
+3. Supplier Payables / Bills (CSV):
+   Path: D:\jsb\data\sample-supplier-bills.csv
+   Format: CSV (Bill Number, Supplier, Amount, Due Date, Status, Category, Reference)
+   Target Tab: 'Import records' -> 'Supplier Bills'
+
+4. Supplier Payables / Bill (PDF):
+   Path: D:\jsb\data\sample-supplier-bill.pdf
+   Format: PDF table
+   Target Tab: 'Import records' -> 'Supplier Bills'
+
+
+================================================================================
+2. HOW TO RUN THE UPDATED APPLICATION
+================================================================================
+The updated FinSight application includes dark navigation, tabbed staging,
+synthetic demo profiles, and loan-readiness simulation.
+
+Access the running app:
+  http://localhost:8503  (or http://localhost:8501)
+
+Or start from PowerShell:
+  cd D:\jsb
+  .\.venv\Scripts\Activate.ps1
+  streamlit run app.py --server.port 8503
+
+
+================================================================================
+3. EXPECTED OUTPUTS PER SCREEN (USING SAMPLE-TRANSACTIONS.CSV)
+================================================================================
+
+Baseline Inputs:
+  * Opening Cash Balance: ₹1,00,000.00 (configured in Settings)
+  * Minimum Reserve: ₹30,000.00
+  * File Uploaded: D:\jsb\data\sample-transactions.csv (8 records)
+
+---
+SCREEN: Overview (Executive Health & Metrics)
+---
+Expected Outputs:
+  * Health Score:          92 / 100 (Band: 'Healthy')
+  * Available Cash:        ₹2,79,000.00
+  * Cash Inflows:          ₹3,50,000.00
+  * Cash Outflows:         ₹1,71,000.00
+  * Net Cash Flow:         +₹1,79,000.00
+  * Operating Profit:      ₹1,79,000.00
+  * Operating Margin:      51.14%
+  * Active Risk Alerts:    0 critical breaches
+
+---
+SCREEN: Cash & Forecast
+---
+Expected Outputs:
+  * 30-Day Starting Cash:  ₹2,79,000.00
+  * Minimum Daily Balance: ₹2,79,000.00
+  * Day 30 Closing Cash:   ₹2,79,000.00
+  * Reserve Status:        Safe (₹2,49,000 buffer above minimum threshold)
+
+---
+SCREEN: Loan Readiness & Simulator
+---
+Expected Outputs:
+  * Debt Service Ratio:    Eligible / Headroom available
+  * Recommended Buffer:    Preserved
+================================================================================

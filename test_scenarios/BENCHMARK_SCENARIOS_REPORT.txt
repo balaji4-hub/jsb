@@ -1,0 +1,168 @@
+================================================================================
+FINSIGHT 3-TIER BUSINESS SCENARIO BENCHMARK
+Situations: Good (Healthy) | Normal (Everyday) | Bad (Distressed)
+================================================================================
+
+This document provides exact inputs and expected deterministic outputs for all 
+three scenarios across every screen in FinSight.
+
+All CSV files are saved and ready to upload in:
+  d:\jsb\test_scenarios\
+
+Files:
+  1. Good Situation:   d:\jsb\test_scenarios\01_good_bank_statement.csv
+  2. Normal Situation: d:\jsb\test_scenarios\02_normal_bank_statement.csv
+  3. Bad Situation:    d:\jsb\test_scenarios\03_bad_bank_statement.csv
+
+--------------------------------------------------------------------------------
+1. SCENARIO A: GOOD SITUATION (High Cash, Strong Margins, Bank Ready)
+--------------------------------------------------------------------------------
+
+A. SCREEN 1: "Get started" (Setup Questions)
+   - Proprietor Name: Rajesh Kumar
+   - Enterprise Name: Zenith Industrial Engineering
+   - Business Type: Small / Light Manufacturing
+   - Customer Credit Days: 30 days
+   - Supplier Credit Days: 30 days
+   - Verified Opening Cash Balance: Rs 250,000
+   - Minimum Cash Reserve: Rs 50,000
+
+B. SCREEN 2: "Import records" (Inputs)
+   - Bank Statement: 01_good_bank_statement.csv
+     * Total Inflows: Rs 650,000 across 3 client receipts
+     * Total Outflows: Rs 225,000 across rent, steel, wages, utilities
+   - Customer Invoices (Receivables):
+     * Apex Corp: Rs 160,000 (Due in 5 days)
+     * Zenith Retail: Rs 140,000 (Due in 15 days)
+   - Supplier Bills (Payables):
+     * Steel Suppliers Ltd: Rs 60,000 (Due in 8 days)
+   - Loan Repayments:
+     * Machinery Term Loan EMI: Rs 25,000 (Due in 12 days)
+   - Balance Sheet Assets & Debt:
+     * Total Assets: Rs 1,200,000 | Total Debt: Rs 150,000
+
+C. EXPECTED OUTPUTS ACROSS SCREENS:
+   - Screen 3 ("Overview"):
+     * Cash Received: Rs 650,000.00
+     * Cash Outflows: Rs 225,000.00
+     * Operating Profit Proxy: Rs 425,000.00 (Margin: +65.4%)
+     * Available Bank Cash Now: Rs 675,000.00
+     * Financial Health Score: 96 / 100 (Band: Healthy)
+     * Active Warning Alerts: 0 (No warnings)
+   - Screen 4 ("Financial Data / Forecast"):
+     * 30-Day Lowest Projected Cash: Rs 675,000.00
+     * 30-Day Ending Closing Cash: Rs 890,000.00
+     * Reserve Breach Days: 0 (Balance stays Rs 625,000+ above minimum reserve)
+   - Screen 5 ("Loan Readiness" for Rs 500,000 request):
+     * Loan Assessment Verdict: Ready
+     * Maximum Safe Loan Capacity: Rs 3,072,184.96
+     * Monthly Operating Cash Generation: Rs 514,286.00 / month
+
+--------------------------------------------------------------------------------
+2. SCENARIO B: NORMAL SITUATION (Everyday Balanced Retailer/Trader)
+--------------------------------------------------------------------------------
+
+A. SCREEN 1: "Get started" (Setup Questions)
+   - Proprietor Name: Vikram Sharma
+   - Enterprise Name: City Star Wholesale Traders
+   - Business Type: Wholesale & Distribution
+   - Customer Credit Days: 21 days
+   - Supplier Credit Days: 15 days
+   - Verified Opening Cash Balance: Rs 80,000
+   - Minimum Cash Reserve: Rs 30,000
+
+B. SCREEN 2: "Import records" (Inputs)
+   - Bank Statement: 02_normal_bank_statement.csv
+     * Total Inflows: Rs 240,000 across 3 customer receipts
+     * Total Outflows: Rs 170,000 across rent, inventory, salaries, packaging
+   - Customer Invoices (Receivables):
+     * Metro Mart: Rs 75,000 (Due in 7 days)
+     * City Traders: Rs 50,000 (Due in 20 days)
+   - Supplier Bills (Payables):
+     * Local Distributor Co: Rs 55,000 (Due in 10 days)
+   - Loan Repayments:
+     * Working Capital Overdraft Interest: Rs 18,000 (Due in 14 days)
+   - Balance Sheet Assets & Debt:
+     * Total Assets: Rs 450,000 | Total Debt: Rs 90,000
+
+C. EXPECTED OUTPUTS ACROSS SCREENS:
+   - Screen 3 ("Overview"):
+     * Cash Received: Rs 240,000.00
+     * Cash Outflows: Rs 170,000.00
+     * Operating Profit Proxy: Rs 70,000.00 (Margin: +29.2%)
+     * Available Bank Cash Now: Rs 150,000.00
+     * Financial Health Score: 91 / 100 (Band: Healthy)
+     * Active Warning Alerts: 0 (Stable operations)
+   - Screen 4 ("Financial Data / Forecast"):
+     * 30-Day Lowest Projected Cash: Rs 150,000.00
+     * 30-Day Ending Closing Cash: Rs 202,000.00
+     * Reserve Breach Days: 0 (Maintains comfortable Rs 120,000+ cushion)
+   - Screen 5 ("Loan Readiness" for Rs 500,000 request):
+     * Loan Assessment Verdict: Not Ready (Requested EMI exceeds safe monthly capacity)
+     * Maximum Safe Loan Capacity: Rs 370,612.79 (Safe EMI: Rs 12,668/month)
+     * Action Recommended: Reduce loan request to Rs 350,000 or extend term to 5 years.
+
+--------------------------------------------------------------------------------
+3. SCENARIO C: BAD SITUATION (Severe Cash Deficit, Overdue Debts, Distressed)
+--------------------------------------------------------------------------------
+
+A. SCREEN 1: "Get started" (Setup Questions)
+   - Proprietor Name: Ramesh Patel
+   - Enterprise Name: Patel Component Works
+   - Business Type: Small / Light Manufacturing
+   - Customer Credit Days: 45 days
+   - Supplier Credit Days: 7 days
+   - Verified Opening Cash Balance: Rs 25,000
+   - Minimum Cash Reserve: Rs 40,000
+
+B. SCREEN 2: "Import records" (Inputs)
+   - Bank Statement: 03_bad_bank_statement.csv
+     * Total Inflows: Rs 85,000 (Weak counter receipts & scrap sales)
+     * Total Outflows: Rs 237,000 (Heavy premises rent, wages, emergency supplies)
+   - Customer Invoices (Receivables):
+     * Defaulting Buyer Inc: Rs 80,000 (Overdue by 35 days, expected 40 days later)
+   - Supplier Bills (Payables):
+     * Aggressive Creditor Ltd: Rs 90,000 (Due in 4 days)
+     * Power Utility Board: Rs 25,000 (Due in 6 days)
+   - Loan Repayments:
+     * Bank Secured Loan EMI: Rs 45,000 (Due in 8 days)
+   - Balance Sheet Assets & Debt:
+     * Total Assets: Rs 200,000 | Total Debt: Rs 280,000 (Insolvent: Liabilities > Assets)
+
+C. EXPECTED OUTPUTS ACROSS SCREENS:
+   - Screen 3 ("Overview"):
+     * Cash Received: Rs 85,000.00
+     * Cash Outflows: Rs 237,000.00
+     * Operating Profit Proxy: -Rs 152,000.00 (Severe Loss Margin: -178.8%)
+     * Available Bank Cash Now: -Rs 127,000.00 (Overdrawn bank balance)
+     * Financial Health Score: 20 / 100 (Band: Critical / Distressed)
+     * Active Warning Alerts: 4 Critical & High severity warnings:
+       1. Liquidity breach (Negative cash)
+       2. Delayed receivables (Overdue by 35 days)
+       3. Supplier payment pressure (Imminent legal/utility bills)
+       4. Repayment risk (Rs 45,000 EMI cannot be honored)
+   - Screen 4 ("Financial Data / Forecast"):
+     * 30-Day Lowest Projected Cash: -Rs 287,000.00 (Deep overdraft)
+     * 30-Day Ending Closing Cash: -Rs 287,000.00
+     * Reserve Breach Days: 30 out of 30 days in critical deficit
+   - Screen 5 ("Loan Readiness" for Rs 500,000 request):
+     * Loan Assessment Verdict: Not Ready (Blocked)
+     * Maximum Safe Loan Capacity: Rs 0.00
+     * Action Recommended: Resolve immediate reserve breach and recover overdue receivables before seeking credit.
+
+================================================================================
+SUMMARY COMPARISON TABLE (OUTPUT COMPARISON)
+================================================================================
+
+Metric / Screen               | Good Situation      | Normal Situation    | Bad Situation
+------------------------------|---------------------|---------------------|--------------------
+Operating Inflows (Sales)     | Rs 650,000          | Rs 240,000          | Rs 85,000
+Operating Expenses (Outflows) | Rs 225,000          | Rs 170,000          | Rs 237,000
+Operating Profit Proxy        | +Rs 425,000 (+65%)  | +Rs 70,000 (+29%)   | -Rs 152,000 (-178%)
+Available Bank Cash           | Rs 675,000          | Rs 150,000          | -Rs 127,000 (Overdrawn)
+30-Day Ending Cash Forecast   | Rs 890,000          | Rs 202,000          | -Rs 287,000
+Reserve Breach Days (of 30)   | 0 days              | 0 days              | 30 days (Full breach)
+Financial Health Score        | 96 / 100 (Healthy)  | 91 / 100 (Healthy)  | 20 / 100 (Critical)
+Active Risk Warnings          | 0                   | 0                   | 4 Critical Risks
+Loan Readiness Verdict        | Ready (Rs 30.7L cap)| Not Ready (Rs 3.7L) | Not Ready (Rs 0 cap)
+================================================================================

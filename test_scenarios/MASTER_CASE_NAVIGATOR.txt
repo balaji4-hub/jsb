@@ -1,0 +1,165 @@
+================================================================================
+FINSIGHT 3-CASE MASTER NAVIGATOR & VERIFICATION GUIDE
+================================================================================
+
+This document is your complete step-by-step master guide. Use it to navigate 
+between pages and try all 3 situations (Good, Normal, Bad).
+
+================================================================================
+PART 1: THE CORE CONCEPTS EXPLAINED SIMPLY
+================================================================================
+
+1. WHY DO WE UPLOAD A BANK STATEMENT?
+   - A bank statement is the real history of your business cash. It tells FinSight 
+     every rupee that entered (Credit/Inflow) and every rupee spent (Debit/Outflow).
+   - What happens after uploading? FinSight calculates:
+     * Starting Bank Balance + All Receipts - All Payments = Available Bank Cash.
+     * Tells you your exact Operating Profit.
+     * Shows whether you are spending more than you earn.
+
+2. WHAT IS A CUSTOMER INVOICE? (Explained like you are 10 years old)
+   - Imagine you sell 10 boxes of chocolate to your friend Rahul for Rs 100 each.
+   - Rahul says: "I don't have Rs 1,000 right now. I will pay you next Monday."
+   - You write a paper that says: "Rahul owes me Rs 1,000 on next Monday."
+   - That paper is a CUSTOMER INVOICE.
+   - Impact in FinSight: FinSight knows Rs 1,000 is coming into your pocket next 
+     Monday, so it raises your future cash line in the forecast graph.
+
+3. WHAT IS A SUPPLIER BILL?
+   - Now imagine you bought the cocoa and sugar to make the chocolates from a shopkeeper.
+   - The shopkeeper gives you a bill for Rs 400 and says: "Pay me this Friday."
+   - That bill is a SUPPLIER BILL (Payable).
+   - Impact in FinSight: FinSight marks Friday as a day where Rs 400 must leave your bank, 
+     preventing you from spending that money on other things.
+
+4. WHAT ARE ASSETS AND LIABILITIES?
+   - ASSET: Things you OWN that have value (your bicycle, chocolate making machine, shop).
+   - LIABILITY: Long-term debts you OWE (a Rs 50,000 bank loan, borrowed money).
+   - FinSight only asks for this to calculate your Loan Readiness and Net Worth.
+
+5. "EITHER UPLOAD OR ENTER" RULE:
+   - When you upload a PDF or CSV in any of the 3 tabs (Bank, Invoice, Supplier), 
+     FinSight reads the file automatically.
+   - You do NOT have to fill manual boxes. The duplicate manual boxes at the bottom 
+     have been completely removed to avoid any confusion.
+
+================================================================================
+PART 2: STEP-BY-STEP TESTING FOR ALL 3 CASES
+================================================================================
+
+Before starting a new case, go to "Settings" -> expand "Delete local financial records" 
+-> type your Business ID to start fresh, OR simply switch to a fresh workspace!
+
+--------------------------------------------------------------------------------
+CASE 1: GOOD SITUATION (Thriving, Healthy Manufacturer)
+--------------------------------------------------------------------------------
+Folder Path: d:\jsb\test_scenarios\scenario_good\
+
+STEP 1: "Get started"
+  - Signatory Name: Rajesh Kumar
+  - Business Name: Zenith Industrial Engineering
+  - Customer Credit Days: 30
+  - Supplier Credit Days: 30
+  - Opening Cash: Rs 250,000
+  - Minimum Reserve: Rs 50,000
+
+STEP 2: "Import records"
+  - Tab 1 (Bank Statements): Upload "bank_statement.csv"
+    Click "Open and analyze file" -> Click "Import reviewed statement rows"
+  - Tab 2 (Customer Invoices): Upload "customer_invoice_apex.pdf"
+    Auto-detects: Apex Corp, INV-APX-01, Rs 160,000. Click "Save customer invoice".
+    (Optional): Also upload "customer_invoice_zenith_retail.pdf" (Rs 140,000).
+  - Tab 3 (Supplier Bills): Upload "supplier_bill_steel.pdf"
+    Auto-detects: Steel Suppliers Ltd, BILL-801, Rs 60,000. Click "Save supplier bill".
+  - (Optional Scheduled EMI): Expand "Scheduled Loan Repayments" -> Enter Rs 25,000 -> Save.
+
+STEP 3: Check "Overview" (Expected Output):
+  - Cash Received: Rs 650,000.00
+  - Cash Outflows: Rs 225,000.00
+  - Operating Profit: +Rs 425,000.00 (Profit Margin: +65.4%)
+  - Available Bank Cash: Rs 675,000.00
+  - Financial Health Score: 96 / 100 (Healthy)
+  - Active Warnings: 0 warnings
+  - 30-Day Cash Forecast: Climbs to Rs 890,000 (Stays way above green line)
+
+STEP 4: Check "Loan readiness" (Expected Output):
+  - Loan Verdict: Ready
+  - Safe Max Loan Capacity: Rs 30,72,184.00
+
+--------------------------------------------------------------------------------
+CASE 2: NORMAL SITUATION (Balanced Everyday Wholesale Trader)
+--------------------------------------------------------------------------------
+Folder Path: d:\jsb\test_scenarios\scenario_normal\
+
+STEP 1: "Get started"
+  - Signatory Name: Vikram Sharma
+  - Business Name: City Star Wholesale Traders
+  - Customer Credit Days: 21
+  - Supplier Credit Days: 15
+  - Opening Cash: Rs 80,000
+  - Minimum Reserve: Rs 30,000
+
+STEP 2: "Import records"
+  - Tab 1 (Bank Statements): Upload "bank_statement.csv"
+    Click "Open and analyze file" -> Click "Import reviewed statement rows"
+  - Tab 2 (Customer Invoices): Upload "customer_invoice_metro_mart.pdf"
+    Auto-detects: Metro Mart, INV-MM-09, Rs 75,000. Click "Save customer invoice".
+  - Tab 3 (Supplier Bills): Upload "supplier_bill_distributor.pdf"
+    Auto-detects: Local Distributor Co, BILL-DIS-1, Rs 55,000. Click "Save supplier bill".
+
+STEP 3: Check "Overview" (Expected Output):
+  - Cash Received: Rs 240,000.00
+  - Cash Outflows: Rs 170,000.00
+  - Operating Profit: +Rs 70,000.00 (Profit Margin: +29.2%)
+  - Available Bank Cash: Rs 150,000.00
+  - Financial Health Score: 91 / 100 (Healthy)
+  - Active Warnings: 0 warnings
+  - 30-Day Cash Forecast: Ending cash Rs 202,000.00
+
+STEP 4: Check "Loan readiness" (Expected Output):
+  - Loan Verdict: Not Ready for Rs 5,00,000 (Safe Max Loan: Rs 3,70,612.00)
+  - Explains that Rs 17,000 EMI exceeds the business's safe Rs 12,668 monthly limit.
+
+--------------------------------------------------------------------------------
+CASE 3: BAD SITUATION (Distressed Workshop with Cash Deficit)
+--------------------------------------------------------------------------------
+Folder Path: d:\jsb\test_scenarios\scenario_bad\
+
+STEP 1: "Get started"
+  - Signatory Name: Ramesh Patel
+  - Business Name: Patel Component Works
+  - Customer Credit Days: 45
+  - Supplier Credit Days: 7
+  - Opening Cash: Rs 25,000
+  - Minimum Reserve: Rs 40,000
+
+STEP 2: "Import records"
+  - Tab 1 (Bank Statements): Upload "bank_statement.csv"
+    Click "Open and analyze file" -> Click "Import reviewed statement rows"
+  - Tab 2 (Customer Invoices): Upload "customer_invoice_defaulting_buyer.pdf"
+    Auto-detects: Defaulting Buyer Inc, INV-DEF-99, Rs 80,000 (Overdue).
+  - Tab 3 (Supplier Bills): Upload "supplier_bill_aggressive_creditor.pdf"
+    Auto-detects: Aggressive Creditor Ltd, LEGAL-BILL-1, Rs 90,000. Click "Save supplier bill".
+  - Also upload "supplier_bill_power_utility.pdf" (Rs 25,000 arrears).
+
+STEP 3: Check "Overview" (Expected Output):
+  - Cash Received: Rs 85,000.00
+  - Cash Outflows: Rs 237,000.00
+  - Operating Profit: -Rs 152,000.00 (Severe Loss Margin: -178.8%)
+  - Available Bank Cash: -Rs 127,000.00 (Bank Overdraft)
+  - Financial Health Score: 20 / 100 (Critical)
+  - Active Warnings: 4 Critical alerts (Delayed receivables, liquidity breach, supplier pressure)
+  - 30-Day Cash Forecast: Sinks to -Rs 287,000 (Chart dips deep below minimum reserve line)
+
+STEP 4: Check "Loan readiness" (Expected Output):
+  - Loan Verdict: Not Ready (Blocked)
+  - Safe Max Loan: Rs 0.00 (Must resolve overdue debt and cash breach before applying)
+
+================================================================================
+PART 3: DIRECT FILE LOCATION SUMMARY
+================================================================================
+Master Benchmark Text:   d:\jsb\test_scenarios\MASTER_CASE_NAVIGATOR.txt
+Scenario Good Folder:    d:\jsb\test_scenarios\scenario_good\
+Scenario Normal Folder:  d:\jsb\test_scenarios\scenario_normal\
+Scenario Bad Folder:     d:\jsb\test_scenarios\scenario_bad\
+================================================================================

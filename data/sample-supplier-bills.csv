@@ -1,0 +1,4 @@
+﻿Bill Number,Supplier,Amount,Due Date,Status,Category,Reference
+BILL-2026-101,Reliable Raw Material Corp,45000,2026-11-08,unpaid,Supplies,PO-4410
+BILL-2026-102,National Power & Utilities,14000,2026-11-15,unpaid,Utilities,ELEC-NOV
+BILL-2026-103,FastTrack Freight Services,18500,2026-11-22,unpaid,Logistics,FRT-8821

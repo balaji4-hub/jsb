@@ -1,0 +1,4 @@
+﻿Invoice Number,Customer,Amount,Due Date,Expected Date,Status,Reference
+INV-2026-001,Metro Retailers Pvt Ltd,85000,2026-11-05,2026-11-04,unpaid,PO-9912
+INV-2026-002,Zenith Logistics Solutions,120000,2026-11-12,2026-11-10,unpaid,PO-9945
+INV-2026-003,Apex Engineering Works,65000,2026-11-20,2026-11-18,unpaid,PO-9978

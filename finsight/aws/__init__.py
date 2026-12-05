@@ -1,0 +1,1 @@
+﻿"""Optional AWS integration adapters."""

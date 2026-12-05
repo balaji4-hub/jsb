@@ -1,0 +1,9 @@
+Date,Description,Amount,Direction,Category,Reference
+2026-10-02,Customer Receipt - Metro Mart,95000,Credit,Sales,INV-MM-11
+2026-10-05,Shop Floor Rent,30000,Debit,Rent,RENT-OCT
+2026-10-09,Wholesale Inventory Supplies,65000,Debit,Supplies,WH-202
+2026-10-13,Customer Receipt - City Traders,80000,Credit,Sales,INV-CT-02
+2026-10-17,Employee Wages,55000,Debit,Payroll,WAGE-OCT
+2026-10-20,Utility & Internet Bill,9000,Debit,Utilities,UTIL-119
+2026-10-22,Customer Advance - Local Outlet,65000,Credit,Sales,INV-LO-88
+2026-10-23,Packaging & Shipping Charges,11000,Debit,Logistics,PKG-412
